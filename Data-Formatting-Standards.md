@@ -15,6 +15,6 @@ A new folder '/experimenter/animal/recordings/' will contain all raw recordings.
 
 ### LFP
 
-The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file.
+The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp.mat file.
 This file has the LFP data for every channel in the recording.
 The channels are mapped according to the probe used.
