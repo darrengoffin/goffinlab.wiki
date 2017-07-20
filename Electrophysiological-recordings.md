@@ -1,0 +1,1 @@
+The electrophysiological signals are acquired continuously at 20 kHz sampling rate and bandpass-filtered between 0.1 Hz – 6 kHz.
