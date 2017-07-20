@@ -12,7 +12,7 @@ We break our repository into preprocessing elements (automated processing to ext
 Unless stated otherwise, electrophysiological signals are acquired continuously at 20 kHz sampling rate and bandpass-filtered between 0.1 Hz – 6 kHz.
 
 ### Preprocessing
-All data is preprocessed into a single set of formats that can then be used by our analysis code. 
+All data are preprocessed into a single set of formats that can then be used by our analysis code. 
 Those formats are described under the ['Data Formatting Standards'](https://github.com/darrengoffin/goffinlab/wiki/Data-Formatting-Standards) page on the wiki.
 
 ### Analysis
