@@ -1,6 +1,3 @@
-Welcome to the goffinlab wiki!
-
-
 # LFP
 
 The raw (1250Hz, all channels) LFP will be stored in a baseName.lfp file.
