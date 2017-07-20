@@ -1,4 +1,5 @@
 You recordings should be placed into a folder with the following basepath: '/experimenter/animal/recording'
+
 – replace experimenter with your name
 – replace animal with the animal ID
 
