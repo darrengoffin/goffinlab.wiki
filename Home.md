@@ -14,3 +14,8 @@ Unless stated otherwise, electrophysiological signals are acquired continuously 
 ### Preprocessing
 All data is preprocessed into a single set of formats that can then be used by our analysis code. 
 Those formats are described under the ['Data Formatting Standards'](https://github.com/darrengoffin/goffinlab/wiki/Data-Formatting-Standards) page on the wiki.
+
+### Analysis
+Analysis scripts begin "DG_". In this way, we avoid name duplication with the other external packages (and all our code can be searched in Matlab with TAB autocomplete).
+
+All analyses must be performed using these scripts. If you generate your own scripts they must be added to this repo to ensure consistency and correct coding. 
