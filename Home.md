@@ -1,4 +1,4 @@
-Welcome to the goffinlab wiki!
+Welcome to the Goffin Lab wiki.
 
 ## Overview
 
