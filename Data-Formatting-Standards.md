@@ -1,8 +1,6 @@
 ### Basepath
 
-You recordings should be placed into a folder with the following basepath: 
-
-'/experimenter/animal/recording'
+You recordings should be placed into a folder with the following basepath: '/experimenter/animal/recording'
 
 * Replace experimenter with your name
 * Replace animal with the animal ID
