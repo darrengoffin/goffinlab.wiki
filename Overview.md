@@ -1,4 +1,4 @@
-## Goal
+### Goal
 This repo will store all the code you will need as a Goffin Lab member.
 
 ## Approach
