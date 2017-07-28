@@ -15,9 +15,9 @@ A new folder '/experimenter/animal/recordings/' will contain all raw recordings.
 
 ### LFP
 
-To analyse LFP data, we reduce the sampling rate of our acquired data to something more manageable and that speeds up computations. The lab uses a sample rate of 1250 Hz for LFP analysis.
+To analyse LFP data, we reduce the sampling rate of our acquired data to something more manageable. The lab uses a sample rate of 1250 Hz for LFP analysis.
 
-Decimation is a 2-step process: 
+This is known as decimation and involves a 2-step process: 
 1. Reduce high-frequency signal components with a digital lowpass filter.
 2. Downsample the filtered signal by R; that is, keep only every Mth sample (i.e. R = 20000 Hz / 1250 Hz = 16).
 
