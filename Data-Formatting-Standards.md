@@ -21,7 +21,7 @@ Decimation is a 2-step process:
 1. Reduce high-frequency signal components with a digital lowpass filter.
 2. Downsample the filtered signal by M; that is, keep only every Mth sample (i.e. M = 20000 Hz / 1250 Hz = 16).
 
-**Why do we first use a lowpass filter?**
+*Why do we first use a lowpass filter?*
 
 Downsampling alone causes aliasing of high-frequency signal components. The first step, if necessary, is to suppress aliasing to an acceptable level. To ensure this, the cutoff frequency must be less than 1 / M times the Nyquist (i.e. (1 / 16) * 10000Hz = 625 Hz).
 
