@@ -24,7 +24,7 @@ Decimation is a 2-step process:
 *Why do we first use a lowpass filter?*
 Downsampling alone causes aliasing of high-frequency signal components. The first step, if necessary, is to suppress aliasing to an acceptable level. To ensure this, the cutoff frequency must be less than 1 / R times the Nyquist (i.e. (1 / 16) * 10000Hz = 625 Hz).
 
-To achieve this, we use the Matlab function *decimate()*. This function filters the data with an 8th order Chebyshev Type I lowpass filter with cutoff frequency .8*(Fs/2)/R (500 Hz), before resampling at 1/R times the original sample rate. 
+To achieve this, we use the Matlab function ***decimate()***. This function filters the data with an 8th order Chebyshev Type I lowpass filter with cutoff frequency .8*(Fs/2)/R (500 Hz), before resampling at 1/R times the original sample rate. 
 
 
 
