@@ -26,4 +26,15 @@ Downsampling alone causes aliasing of high-frequency signal components. The firs
 
 To achieve this, we use the Matlab function **decimate()**. This function filters the data with an 8th order Chebyshev Type I lowpass filter with cutoff frequency .8*(Fs/2)/M (i.e 500 Hz), before resampling at 1/M times the original sample rate (i.e. 1250 Hz). 
 
-We then store this data in a struct called LFP. This struct is saved as a baseName.lfp.mat file. This file has the LFP data for every channel in the recording. The channels are mapped according to the probe used.
+We then store this data in a struct called LFP. 
+The LFP struct contains the following information:
+- animalID
+- genotype
+- date
+- probeType
+- timeSamples
+- sampleRate (1250 Hz)
+- data (LFP data)
+- numberOfElectrodes
+
+This struct is saved as a baseName.lfp.mat file. This file has the LFP data for every channel in the recording. The channels are mapped according to the probe used.
